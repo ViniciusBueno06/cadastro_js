@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="script.js"></script>
+</head>
+
+<body>
+
+    <div class="container-pai">
+        <button onclick="cadastro()">Cadastrar</button>
+        <button onclick="listar()">Listar</button>
+        <button onclick="remover_filme()">Remover</button>
+        <button onclick="btn_editar()">Editar</button>
+
+
+        <div id="img_inicio" class="inicio">
+            <img src="undraw_add_files_re_v09g.svg">
+        </div>
+
+
+        <div id="container-cadastro" class="container-cadastro">
+            <h1>Cadastrar filme</h1>
+
+            <label for="titulo">Titulo do filme</label>
+            <input type="text" name="titulo" id="titulo" class="input-cadastro" placeholder="Insira o titulo">
+
+            <label for="img_src">Endereço da imagem</label>
+            <input type="text" id="img_src" class="input-cadastro" name="img" placeholder="Insira a imagem">
+
+            <label for="descricao">Descrição</label>
+            <textarea type="text" id="descricao" class="input-cadastro" name="descricao" placeholder="Insira a descrição"></textarea>
+
+            <button onclick="adicionar()" id="adicionar-desc">Adicionar</button>
+        </div>
+
+        
+
+        <div id="container-remover" class="div-remove">
+        </div>
+
+        <div id="container-editar" class="div-edit">
+        </div>
+
+
+    </div>
+
+    <div class="container-listar" id="container-listar">
+            </div>
+
+
+</body>
+
+</html>

@@ -1,0 +1,214 @@
+@import url('https://fonts.googleapis.com/css?family=Lobster+Two');
+*{
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+}
+body {
+background-image: url('netflix-3.jpg');
+width: 100%;
+background-repeat: no-repeat;
+background-attachment: fixed;
+background-size: cover;
+}
+.container-pai h1{
+    font-family: "Lobster Two", cursive;
+    margin-bottom: 10px;
+}
+#adicionar-desc{
+    background-color: #7e07cdc8;
+    color: white;
+    font-weight: normal;
+}
+#adicionar-desc:hover{
+    background-color: #6c05b033;
+    color: #ffffff;
+}
+.container-cadastro h4 {
+    margin: 10px
+}
+.inicio {
+    display: flex;
+    width: 350px;
+    flex-direction: column;
+    margin: 0 auto;
+    margin-top: 20px;
+}
+
+.container-pai {
+    text-align: center;
+    justify-content: center;
+    align-items: center;
+    margin-left: auto;
+    margin-right: auto;
+    margin-top: 60px;
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+    background-color: transparent;
+    width: 500px;
+    padding: 10px;
+    backdrop-filter: blur(12px);
+    border-radius: 10px;
+    border: 1px solid  rgba(255, 255, 255, 0.096);
+}
+
+.container-pai button {
+ 
+    width: 100px;
+    margin-bottom: 10px;
+    font-size: 14px;
+    height: 50px;
+    cursor: pointer;
+
+    border-radius: 8px;
+   font-family: Verdana, Geneva, Tahoma, sans-serif;    
+    /* box-shadow: 2px 2px 2px rgba(0, 0, 0, 0.89); */
+    color: #ffffff;
+    background-color: #7c32aeda;
+    border: 1px solid #ffffff35;
+
+}
+
+button:hover {
+    background-color: #fcfcfc55;
+    transform: translateY(-2px);
+    transition: 0.3s;
+}
+
+.container-cadastro {
+    
+    color: white;
+    display: none;
+    outline: none;
+    margin: 0 auto;
+    flex-direction: column;
+    width: 400px;
+    padding: 15px;
+    border-radius: 10px;
+
+}
+
+
+.container-cadastro label {
+    text-align: left;
+}
+.input-cadastro{
+    border-radius: 5px;
+    padding: 10px;
+    margin-bottom: 10px;
+    margin-top: 8px;
+    border: 1px solid rgba(255, 255, 255, 0.212);
+    font-family: verdana;
+    background-color: #cccccc00;
+    color: white;
+    outline: none;
+}
+.input-cadastro::placeholder{
+    color: #ccc;
+}
+
+.container-listar {
+    display: none;
+    flex-direction: row;
+    flex-wrap: wrap;
+    justify-content: center;
+}
+
+#adicionar-desc {
+    margin: 0 auto;
+}
+
+.card {
+    width: 250px;
+    min-height: 400px;
+    background-color: rgba(248, 248, 248, 0.724);
+    text-align: center;
+    padding: 10px;
+    border-radius: 10px;
+    flex-wrap: wrap;
+    border: 1px solid rgb(147, 147, 147);
+    margin: 10px;
+    font-size: 15px;
+    word-wrap: break-word;
+    backdrop-filter: blur(10px);
+
+}
+
+.imagem-card {
+    border-radius: 10px;
+    border: 1px solid rgba(0, 0, 0, 0.265);
+    width: 200px;
+}
+
+
+
+
+.div-remove button{
+    background-color: rgb(223, 0, 0);
+    border: none;
+    color: white;
+    margin: 10px;
+    width: 70%;
+    word-wrap: break-word;
+    
+}
+.div-remove button:hover{
+    background-color: rgb(139, 0, 0);
+    width: 72%;
+}
+
+
+.div-remove{
+ 
+ 
+    display: none;
+    flex-direction: column;
+    margin: 0 auto;
+    align-items: center;
+    flex-direction: column;
+    padding-top: 15px;
+    max-width: 380px;
+    min-height: 400px;
+    color: rgb(255, 255, 255);
+    background-color: #38015d;;
+    border-radius: 10px;
+    border: 1px solid rgb(147, 147, 147);
+    box-shadow: 4px 4px 10px rgba(0, 0, 0, 0.183);
+
+}
+
+button:active {
+    background-color: #c5c5c5 ;
+}
+
+.div-edit{
+    display: none;
+    flex-direction: column;
+    margin: 0 auto;
+    align-items: center;
+    flex-direction: column;
+    padding-top: 15px;
+    max-width: 380px;
+    min-height: 400px;
+    color: rgb(255, 255, 255);
+    background-color: #38015d;;
+    border-radius: 10px;
+    border: 1px solid rgb(147, 147, 147);
+    box-shadow: 4px 4px 10px rgba(0, 0, 0, 0.183);
+}
+.div-edit button{
+    background-color: yellow;
+}
+ 
+ 
+    /* display: none;
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+  
+
+    border-radius: 10px;
+    border: 1px solid rgb(147, 147, 147);
+    box-shadow: 4px 4px 10px rgba(0, 0, 0, 0.183);
+    background-color: rgb(245, 245, 245); */
+
+
+
+
